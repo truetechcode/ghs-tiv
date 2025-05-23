@@ -1,6 +1,6 @@
-# Digital Hymnal App
+# Digital Hymnal App - Atsam A Loho U Dedoo
 
-A mobile application for accessing hymns and listening to live worship radio.
+A mobile application for accessing hymns and listening to live worship radio for the Deeper Life Bible Church TIV Language.
 
 ## Features
 
